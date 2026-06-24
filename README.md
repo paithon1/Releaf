@@ -57,6 +57,4 @@ The backend runs on `http://localhost:3001` by default.
 └── backend/            # Express + Socket.IO server
 ```
 
-## License
 
-MIT
