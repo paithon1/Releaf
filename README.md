@@ -1,4 +1,4 @@
-# MatAid
+# Releaf
 
 A cross-platform materials discovery app built with Expo and React Native (iOS, Android, Web). Browse sustainable and conventional materials, filter by mechanical and environmental properties, compare materials side by side, and view interactive 3D molecular structures.
 
